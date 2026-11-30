@@ -10,14 +10,14 @@ Me apasiona el emprendimiento: entender el negocio y el producto que hay detrás
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [Forja](https://github.com/Samuuell18/proyecto-saas-usuarios) | App de entrenamiento (PWA) en producción · [demo](https://forja-ykwq.onrender.com) | Node.js, Express, MongoDB, OAuth, GitHub Actions, Render |
+| [Forja](https://github.com/Samuuell18/forja) | App de entrenamiento (PWA) en producción · [demo](https://forja-ykwq.onrender.com) | Node.js, Express, MongoDB, OAuth, GitHub Actions, Render |
 | [SubTracker](https://github.com/Samuuell18/ErasmusInternetApplications) | Gestor de suscripciones (Erasmus en Polonia) | Laravel 12, PHP, MySQL |
 | [Pipeline CI/CD en Java](https://github.com/Samuuell18/p2gps) | Spring Boot con integración continua y despliegue en Azure | Java 21, Spring Boot, JUnit, Azure |
 
 ## Tecnologías
 
-**Lenguajes:** JavaScript · TypeScript · Java · PHP · Python · SQL
-**Frameworks:** Node.js · Express · Spring Boot · Laravel · Next.js
+**Lenguajes:** JavaScript · TypeScript · Java · PHP · Python · SQL  
+**Frameworks:** Node.js · Express · Spring Boot · Laravel · Next.js  
 **Datos y DevOps:** MongoDB · MySQL · Git · GitHub Actions · Render · Azure
 
 ## Contacto
